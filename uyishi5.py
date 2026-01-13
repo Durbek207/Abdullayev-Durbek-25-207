@@ -82,7 +82,7 @@
 # print("Natija S =", S)
 
 
-#11
+# 11
 # n = int(input("n = "))
 # S = n
 # for i in range(n + 1, 2 * n + 1):
